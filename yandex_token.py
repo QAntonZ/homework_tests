@@ -1,0 +1,1 @@
+ya_token = "y0__wgBEP3yjPAIGNuWAyDM9v_kF_9EcjJPGpA9quLw1xfWDeLaFNjT"
