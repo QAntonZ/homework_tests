@@ -20,7 +20,7 @@ def take_list(url, ya_token):
         for item in data:
             folders.append(item['name'])
         return folders
-    except:
+    except(KeyError, ValueError):
         return folders
 
 

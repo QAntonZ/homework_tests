@@ -1,7 +1,6 @@
 import pytest
 from createfolderyandex import create_folder, take_list, delete_folder
-from config import API_KEY, API_BASE_URL
-from yandex_token import ya_token
+from config import API_KEY, API_BASE_URL, ya_token
 from http.client import responses
 import requests
 import json
@@ -13,7 +12,7 @@ from first_lesons import check_age, check_triangle, fio
 def disk_prepare():
     create_folder(API_KEY, API_BASE_URL, ya_token, 'Folder')
     yield
-    folders = take_list(API_BASE_URL, ya_token)
+    folders = ['Folder', 'Folder 201']
     for folder in folders:
         delete_folder(API_BASE_URL, folder, ya_token)
 
